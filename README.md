@@ -115,7 +115,7 @@ Then create an Argo CD application with these settings and sync it:
 
 | Field | Value |
 |---|---|
-| Repository | `https://github.com/Apsana-Syed-281999/my_project.git` |
+| Repository | `https://github.com/Apsana-Syed-281999/chargeway_project.git` |
 | Revision | `main` |
 | Path | `manifests_EKS` |
 | Namespace | `chargeway` |
