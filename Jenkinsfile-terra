@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage("Terraform code"){
             steps{
-                git branch: 'main', url: 'https://github.com/Apsana-Syed-281999/my_project.git'
+                git branch: 'main', url: 'https://github.com/Apsana-Syed-281999/chargeway_project.git'
             }
         }
         stage('VPC') {
