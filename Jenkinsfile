@@ -10,7 +10,7 @@ pipeline {
     stages{
         stage("Chargeway Source Code"){
             steps{
-                git branch: 'main', url: 'https://github.com/Apsana-Syed-281999/my_project.git'
+                git branch: 'main', url: 'https://github.com/Apsana-Syed-281999/chargeway_project.git'
             }
         }
         stage("Build and Test"){
