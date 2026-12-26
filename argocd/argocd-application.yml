@@ -1,0 +1,17 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: chargeway
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Apsana-Syed-281999/my_project.git
+    targetRevision: main
+    path: manifests_EKS
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: chargeway
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true
